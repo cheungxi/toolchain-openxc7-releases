@@ -3,22 +3,22 @@
     "owner": "openXC7",
     "repo": "nextpnr",
     "submodules": true,
-    "rev": "8d6d112a89047d151f29f1af8c808b3b4cce70c8",
-    "hash": "sha256-KUpiyd3Y1FoAta+lxlv4nXqKN23rqYP+x+utCKesiIU="
+    "rev": "87bb6bece1bdb39846141ee1f22ffcc01b13a62a",
+    "hash": "sha256-DAU+4LcSIeZVasM1h+ay5O5nVGmnpWtph6by4U1aZnM="
   },
   "prjxray-db": {
     "owner": "openXC7",
     "repo": "prjxray-db",
     "submodules": false,
-    "rev": "76db1a7bd2503f9e25abcb0c06a6d73a472fe5a9",
-    "hash": "sha256-obMxj3h1/rdYgGWtfN3qJE9fM0xUXkzaPwA9aK4rMbE="
+    "rev": "c38347627777af86cf0c12480b972e58924af323",
+    "hash": "sha256-Qqin921irn9Geo2GeUlH8yCivfhtidnlMLyvKPk43Vo="
   },
   "prjxray": {
     "owner": "openXC7",
     "repo": "prjxray",
     "submodules": true,
-    "rev": "930365e9b2b1f3e1b843f688e2598b532551eb3b",
-    "hash": "sha256-yie8G+plKASy1MIk4k6H0j0q7FWV18nZLupQbkqqZWc="
+    "rev": "ef8a11c0083e8fbfab020b6d4e7f0114659f6d9d",
+    "hash": "sha256-7b2hSmgQ2kE1whPaanVCC/NPbtE6nkksI08rw68TMtw="
   },
   "fasm": {
     "owner": "openxc7",
